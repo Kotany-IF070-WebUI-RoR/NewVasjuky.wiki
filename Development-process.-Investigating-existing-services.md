@@ -18,7 +18,7 @@ After the issue was submitted, user receives a unique code to track issue. This 
 User can report issues to section "Problems and Solutions". Form contains fields "What would do you like to report", "Select location". Also it's possible to point place on map. Second part of form is different for each category. Service Open city allows to attach photo and video files.
 Tracking is possible in Comments section of each reported and approved issue.
 
-**Service 4 **is the official service developed by Vinnytsia local authorities.
+**Service 4** is the official service developed by Vinnytsia local authorities.
 Issues can be submitted by clicking on map and after that "Залишити звернення".
 It opens a modal window with fields Контактна особа, Адреса, e-mail, Телефон, Тип питання. Reporter can select categories Аварійна ситуація, Енергетика, Транспорт, Зв’язок, Житлове господарство, Комунальне господарство, Благоустрій, Архітектура та містобудування, Торгівля, громадське харчування, Соціальна сфера, Охорона здоров’я, Освіта та культура, Інші питання, Повідомлення про помилку на мапі. Also reporter can attach file to form.
 Page displays last 500 issues with additional fields "Звіт по виконанню" and "Пов’язани звернення". This fields allows to track progress on issue.
