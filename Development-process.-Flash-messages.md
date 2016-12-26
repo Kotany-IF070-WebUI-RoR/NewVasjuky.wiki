@@ -7,8 +7,8 @@ Declare a .unobtrusive-flash-container element somewhere on the page to contain 
 
 If you want the flash messages to disappear automatically, set this in your Javascript:
 
-UnobtrusiveFlash.flashOptions['timeout'] = 2000; // milliseconds
+`UnobtrusiveFlash.flashOptions['timeout'] = 2000; // milliseconds`
 
 You can config the resulting mapping classes like this:
 
-UnobtrusiveFlash.flashOptions.mapping.notice = 'success'
+`UnobtrusiveFlash.flashOptions.mapping.notice = 'success'`
