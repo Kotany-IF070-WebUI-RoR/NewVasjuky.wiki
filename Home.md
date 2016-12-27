@@ -1,6 +1,7 @@
 # Welcome to the NewVasjuky wiki!
 
-NewVasjuky is a web-application for submitting different issues to local authorities
+NewVasjuky is a web-application for submitting different issues to local authorities.
+Production version based on master branch current state is located on [whispering-wave-20431.herokuapp.com](https://whispering-wave-20431.herokuapp.com/)
 
 ## Table of contents:
 
