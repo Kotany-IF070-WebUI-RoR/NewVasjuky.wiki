@@ -5,6 +5,7 @@ Production version based on master branch current state is located on [whisperin
 
 ## Table of contents:
 
-1. [Development process. Investigating existing services](https://github.com/Kotany-IF070-WebUI-RoR/NewVasjuky/wiki/Development-process.-Investigating-existing-services) 
-2. [Development process. Mockups](https://github.com/Kotany-IF070-WebUI-RoR/NewVasjuky/wiki/Development-process.-Mockups)
-3. [Development process. Flash messages](https://github.com/Kotany-IF070-WebUI-RoR/NewVasjuky/wiki/Development-process.-Flash-messages)
+1. [Investigating existing services](https://github.com/Kotany-IF070-WebUI-RoR/NewVasjuky/wiki/Development-process.-Investigating-existing-services) 
+2. [Mindmap and routing table](https://github.com/Kotany-IF070-WebUI-RoR/NewVasjuky/wiki/Mindmap-and-routing-table)
+3. [Mockups](https://github.com/Kotany-IF070-WebUI-RoR/NewVasjuky/wiki/Development-process.-Mockups)
+4. [Flash messages](https://github.com/Kotany-IF070-WebUI-RoR/NewVasjuky/wiki/Development-process.-Flash-messages)
